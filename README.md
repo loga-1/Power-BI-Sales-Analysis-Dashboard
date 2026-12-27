@@ -27,3 +27,7 @@ Sales_Analysis_Dashboard.pbix
 
 ## Author
 Loganathan R
+
+## Dashboard Preview
+
+![Power BI Dashboard](dashboard.png)
