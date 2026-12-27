@@ -30,4 +30,4 @@ Loganathan R
 
 ## Dashboard Preview
 
-![Power BI Dashboard](dashboard.png)
+![Power BI Dashboard](dashboard.png.png)
